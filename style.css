@@ -1,0 +1,237 @@
+/* GEWORLD Midterms - Diaspora: Dubai, UAE
+   Velvet Red Photo Exhibition Theme
+   Formatted for both screen viewing and PDF export (TNR 12pt, 1.15 line-height, 1-inch margins)
+*/
+
+@page {
+    size: letter;
+    margin: 1in;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 12pt;
+    line-height: 1.15;
+    color: #ffffff;
+    background-color: #3a0408;
+    background-image: radial-gradient(circle at top, #5c0a12 0%, #3a0408 70%, #240205 100%);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+.exhibition-page {
+    width: 100%;
+    max-width: 8.5in;
+    min-height: 10.5in;
+    margin: 24px auto;
+    padding: 1in;
+    background: linear-gradient(145deg, #590910 0%, #42050a 55%, #300307 100%);
+    border: 2px solid #c5a059;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    page-break-after: always;
+    break-after: page;
+}
+
+.exhibition-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+}
+
+/* Header & Intro Page */
+.exhibit-header {
+    text-align: center;
+    border-bottom: 1px solid rgba(197, 160, 89, 0.6);
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+}
+
+.course-tag {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 10pt;
+    color: #e6c98a;
+    margin-bottom: 6px;
+}
+
+.exhibit-title {
+    font-size: 24pt;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.curator-name {
+    font-style: italic;
+    font-size: 12pt;
+    color: #f3e5d0;
+}
+
+.intro-content h2,
+.references-section h2 {
+    font-size: 13pt;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #e6c98a;
+    margin-bottom: 8px;
+    border-left: 3px solid #c5a059;
+    padding-left: 10px;
+}
+
+.intro-content p {
+    text-align: justify;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+.references-section {
+    margin-top: 10px;
+}
+
+.apa-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.apa-list li {
+    padding-left: 0.35in;
+    text-indent: -0.35in;
+    margin-bottom: 6px;
+    font-size: 11pt;
+    line-height: 1.15;
+    word-break: break-word;
+    color: #f7f2eb;
+}
+
+/* Photo Exhibition Pages */
+.plate-label {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 10.5pt;
+    color: #e6c98a;
+    margin-bottom: 16px;
+}
+
+.frame-outer {
+    background-color: #2b0205;
+    border: 4px solid #c5a059;
+    padding: 10px;
+    margin: 0 auto 18px auto;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.6), inset 0 0 8px rgba(0, 0, 0, 0.7);
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.frame-inner {
+    border: 1px solid #f0dfb8;
+    padding: 6px;
+    background-color: #1a0103;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.frame-inner img {
+    display: block;
+    max-width: 100%;
+    max-height: 4.8in;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Dual Gallery for Photo 4 & Photo 4.5 */
+.dual-gallery {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.primary-frame {
+    flex: 2;
+    margin: 0;
+}
+
+.primary-frame .frame-inner img {
+    max-height: 4.4in;
+}
+
+.secondary-frame {
+    flex: 1;
+    margin: 0;
+    padding: 7px;
+    border-width: 3px;
+}
+
+.secondary-frame .frame-inner img {
+    max-height: 2.3in;
+}
+
+.mini-note {
+    font-size: 9pt;
+    font-style: italic;
+    color: #e6c98a;
+    margin-top: 5px;
+}
+
+/* Captions */
+.caption-box {
+    border-top: 1px solid rgba(197, 160, 89, 0.5);
+    padding-top: 14px;
+    margin-top: auto;
+}
+
+.caption-box h3 {
+    font-size: 13pt;
+    color: #e6c98a;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+.caption-box p {
+    text-align: justify;
+    color: #ffffff;
+    font-size: 12pt;
+    line-height: 1.15;
+}
+
+.page-footer {
+    text-align: right;
+    font-size: 10pt;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 14px;
+    letter-spacing: 1px;
+}
+
+/* Print / PDF Export Adjustments */
+@media print {
+    body {
+        background: #42050a !important;
+        margin: 0;
+        padding: 0;
+    }
+
+    .exhibition-page {
+        margin: 0;
+        padding: 0.4in;
+        max-width: none;
+        min-height: 8.8in;
+        box-shadow: none;
+        border: 2px solid #c5a059;
+    }
+}
